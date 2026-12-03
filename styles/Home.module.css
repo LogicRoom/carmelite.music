@@ -455,28 +455,28 @@
     border-left: none;
     border-right: none;
     border-radius: 12px 12px 0 0;
-    padding: 9px 14px calc(9px + env(safe-area-inset-bottom, 0px));
-    gap: 10px;
+    padding: 9px 10px calc(9px + env(safe-area-inset-bottom, 0px));
+    gap: 8px;
   }
 
   .socialsLabel {
-    font-size: 0.65rem;
-    letter-spacing: 0.08em;
+    font-size: 0.6rem;
+    letter-spacing: 0.06em;
   }
 
   .socialsItems {
     flex: 1;
     justify-content: space-around;
-    gap: 8px;
+    gap: 6px;
   }
 
   .socialItem {
-    font-size: 0.78rem;
-    gap: 5px;
+    font-size: 0.72rem;
+    gap: 4px;
   }
 
   .socialIcon {
-    width: 16px;
-    height: 16px;
+    width: 14px;
+    height: 14px;
   }
 }

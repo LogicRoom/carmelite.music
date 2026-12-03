@@ -37,6 +37,12 @@
       "label": "YouTube",
       "url": "https://www.youtube.com/@carmelite.musicc",
       "followers": "121"
+    },
+    {
+      "platform": "soundcloud",
+      "label": "SoundCloud",
+      "url": "https://soundcloud.com/carmelite_music",
+      "followers": "4490"
     }
   ]
 }
