@@ -102,7 +102,35 @@ export default function Home() {
 
         <div className={`${styles.trackSectionWrap} reveal`}>
           <div className={styles.subscribeTabRow}>
-            <p className={styles.pageSubheading}>fresh DJ weapons and remixes every month</p>
+            <div className={styles.straplineTab}>
+              <svg
+                className={styles.straplineIcon}
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.1"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="2.5" />
+              </svg>
+              <span>fresh remixes every month</span>
+              <svg
+                className={styles.straplineArrow}
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.3"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </div>
             <button
               type="button"
               className={styles.subscribeTab}
