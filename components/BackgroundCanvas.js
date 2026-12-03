@@ -9,5 +9,11 @@ export default function BackgroundCanvas() {
     return initBackgroundAnimation(canvasRef.current);
   }, []);
 
-  return <canvas id="background-canvas" ref={canvasRef} className={styles.canvas} />;
+  return (
+    <div className={styles.backdrop} aria-hidden="true">
+      <div className={styles.bgImage} />
+      <div className={styles.bgVignette} />
+      <canvas id="background-canvas" ref={canvasRef} className={styles.canvas} />
+    </div>
+  );
 }

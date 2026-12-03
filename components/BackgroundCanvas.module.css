@@ -1,11 +1,50 @@
-/* 100% instead of 100vh fixes the mobile bottom-bar clipping issue */
-.canvas {
+/* Fixed GPU-composited container keeps the backdrop static while content scrolls on mobile */
+.backdrop {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
+  right: 0;
+  bottom: 0;
   z-index: 0;
   background-color: var(--bg-color);
+  overflow: hidden;
+  pointer-events: none;
+  transform: translateZ(0);
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/background.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 0.58;
+  filter: saturate(1.02) contrast(1.06) brightness(0.95);
+}
+
+.bgVignette {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.32) 0%,
+      rgba(0, 0, 0, 0.14) 45%,
+      rgba(0, 0, 0, 0.44) 100%
+    ),
+    radial-gradient(
+      circle at 50% 42%,
+      rgba(0, 0, 0, 0.08) 0%,
+      rgba(0, 0, 0, 0.48) 90%
+    );
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
   pointer-events: none;
 }
