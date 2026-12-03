@@ -100,10 +100,9 @@ export default function Home() {
           </div>
         </header>
 
-        <p className={styles.pageSubheading}>fresh DJ weapons and remixes every month</p>
-
         <div className={`${styles.trackSectionWrap} reveal`}>
           <div className={styles.subscribeTabRow}>
+            <p className={styles.pageSubheading}>fresh DJ weapons and remixes every month</p>
             <button
               type="button"
               className={styles.subscribeTab}
