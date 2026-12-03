@@ -1,7 +1,7 @@
 .wrapper {
   max-width: 960px;
   margin: 0 auto;
-  padding: 20px 20px 48px;
+  padding: 24px 20px 104px;
   position: relative;
   z-index: 1;
 }
@@ -10,9 +10,9 @@
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 16px;
-  margin-bottom: 22px;
+  margin-bottom: 10px;
   text-align: left;
 }
 
@@ -94,161 +94,258 @@
   text-align: left;
 }
 
-.taglineIcon {
-  width: 20px;
-  height: 20px;
-  color: var(--accent);
-  filter: drop-shadow(0 0 8px rgba(227, 49, 111, 0.65));
+.mixerEmoji {
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1;
+  filter: drop-shadow(0 0 8px rgba(227, 49, 111, 0.45));
+}
+
+.pageSubheading {
+  margin: 0 0 18px 0;
+  text-align: center;
+  font-size: 0.96rem;
+  font-weight: 400;
+  color: var(--text-main);
+  letter-spacing: 0.04em;
+}
+
+.trackSectionWrap {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.subscribeTabRow {
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  z-index: 2;
+}
+
+.subscribeTab {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: var(--text-bright);
+  border: 1px solid var(--accent);
+  border-bottom: none;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  margin-bottom: -1px;
+  padding: 9px 18px;
+  font-family: "Lexend", sans-serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: lowercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(227, 49, 111, 0.45);
+  touch-action: manipulation;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.subscribeIcon {
+  width: 15px;
+  height: 15px;
   flex-shrink: 0;
 }
 
-/* Shared wireframe section card */
+/* Unified track list card */
 .sectionCard {
   background: rgba(12, 12, 15, 0.84);
   border: 1px solid rgba(227, 49, 111, 0.42);
-  border-radius: 10px;
-  padding: 20px 24px;
-  margin-bottom: 20px;
+  border-radius: 10px 0 10px 10px;
+  padding: 22px 24px;
   box-shadow:
     0 0 24px rgba(227, 49, 111, 0.14),
     0 8px 30px rgba(0, 0, 0, 0.85);
   backdrop-filter: blur(8px);
 }
 
-.sectionHeading {
-  margin: 0 0 14px 0;
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--text-bright);
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  text-align: left;
-}
-
-/* 1. VIP Vault */
-.vaultGrid {
-  display: grid;
-  grid-template-columns: minmax(200px, 0.9fr) minmax(0, 1.6fr);
-  gap: 20px;
-  align-items: center;
-}
-
-.vaultCopy .sectionHeading {
-  margin-bottom: 4px;
-}
-
-.vaultText {
-  margin: 0;
-  font-size: 0.92rem;
-  color: var(--text-main);
-  text-align: left;
-}
-
-/* 2. Featured Release */
-.featuredGrid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-
-.wireframeSlot {
-  border: 1px dashed rgba(255, 255, 255, 0.2);
-  border-radius: 8px;
-  background: rgba(18, 18, 22, 0.75);
-  min-height: 120px;
-  padding: 16px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  gap: 8px;
-  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.slotText {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-}
-
-.playCircle {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 2px solid var(--accent);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--text-bright);
-  font-size: 1.05rem;
-  padding-left: 3px;
-  box-shadow: 0 0 16px rgba(227, 49, 111, 0.45);
-  flex-shrink: 0;
-}
-
-.slotTitle {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--text-bright);
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-}
-
-.slotMeta {
-  font-size: 0.78rem;
-  color: #9ca3af;
-}
-
-/* 3. Previous Releases */
 .trackList {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 22px;
 }
 
-.trackRow {
-  border: 1px dashed rgba(255, 255, 255, 0.2);
-  border-radius: 8px;
-  background: rgba(18, 18, 22, 0.75);
-  padding: 20px 22px;
+.trackItem {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.trackRowLeft {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.trackBadge {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: 1px solid rgba(227, 49, 111, 0.65);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--accent);
-  font-size: 0.8rem;
-  box-shadow: 0 0 12px rgba(227, 49, 111, 0.3);
-  flex-shrink: 0;
+.trackItem + .trackItem {
+  padding-top: 22px;
+  border-top: 1px solid rgba(227, 49, 111, 0.2);
 }
 
 .trackTitle {
-  font-size: 1.05rem;
+  margin: 0;
+  font-size: 0.92rem;
   font-weight: 700;
+  color: var(--text-bright);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.soundcloudEmbed {
+  display: block;
+  width: 100%;
+  height: 166px;
+  border: 0;
+  border-radius: 8px;
+  background: #090507;
+}
+
+/* Sticky bottom socials tab */
+.socialsBar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  padding: 0 12px env(safe-area-inset-bottom, 0px);
+  pointer-events: none;
+}
+
+.socialsDock {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background: rgba(10, 10, 13, 0.92);
+  border: 1px solid rgba(227, 49, 111, 0.42);
+  border-bottom: none;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  padding: 10px 20px;
+  backdrop-filter: blur(12px);
+  box-shadow:
+    0 -6px 24px rgba(0, 0, 0, 0.85),
+    0 0 18px rgba(227, 49, 111, 0.16);
+}
+
+.socialsLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.socialsItems {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.socialItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-bright);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.socialItemStatic {
+  cursor: default;
+}
+
+.socialIcon {
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.socialIcon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.socialCount {
+  color: var(--text-bright);
+  letter-spacing: 0.02em;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Subscribe modal */
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.modalCard {
+  width: 100%;
+  max-width: 680px;
+  background: rgba(14, 12, 16, 0.96);
+  border: 1px solid rgba(227, 49, 111, 0.52);
+  border-radius: 12px;
+  padding: 24px;
+  position: relative;
+  box-shadow:
+    0 0 32px rgba(227, 49, 111, 0.2),
+    0 20px 60px rgba(0, 0, 0, 0.85);
+}
+
+.modalClose {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+
+.modalTitle {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
   color: var(--text-bright);
 }
 
-.trackPlaceholderNote {
-  font-size: 0.82rem;
-  color: #9ca3af;
+.modalSubtitle {
+  margin: 0 0 18px;
+  font-size: 0.9rem;
+  color: var(--text-main);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -264,33 +361,31 @@
     box-shadow: 0 0 20px rgba(227, 49, 111, 0.55);
   }
 
-  .wireframeSlot:hover,
-  .trackRow:hover {
-    border-color: var(--accent);
-    box-shadow: 0 0 18px rgba(227, 49, 111, 0.2);
+  .subscribeTab:hover {
+    background: #f14280;
+    border-color: #f14280;
+    color: var(--text-bright);
+    box-shadow: 0 0 24px rgba(227, 49, 111, 0.72);
   }
 
-  .wireframeSlot:hover {
-    transform: translateY(-2px);
+  .modalClose:hover {
+    color: var(--text-bright);
   }
-}
 
-@media (max-width: 900px) {
-  .vaultGrid {
-    grid-template-columns: 1fr;
-    gap: 14px;
+  a.socialItem:hover {
+    color: var(--accent);
+    transform: translateY(-1px);
   }
 }
 
 @media (max-width: 768px) {
   .wrapper {
-    padding: 14px 14px 36px;
+    padding: 18px 14px 96px;
   }
 
   .brandHeader {
     gap: 12px;
-    margin-bottom: 14px;
-    padding-right: 78px;
+    margin-bottom: 8px;
   }
 
   .logoLink {
@@ -304,81 +399,84 @@
   }
 
   .brandTitle {
-    font-size: 1.45rem;
+    font-size: 1.55rem;
     margin-bottom: 2px;
   }
 
   .tagline {
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     gap: 6px;
   }
 
-  .taglineIcon {
-    width: 16px;
-    height: 16px;
+  .mixerEmoji {
+    font-size: 0.9rem;
   }
 
-  .btnTopRight {
-    top: 12px;
-    right: 12px;
-    font-size: 0.68rem;
-    padding: 5px 10px;
-  }
-
-  .sectionCard {
-    padding: 14px 16px;
+  .pageSubheading {
+    font-size: 0.86rem;
     margin-bottom: 14px;
   }
 
-  .sectionHeading {
-    font-size: 1.05rem;
-    margin-bottom: 10px;
+  .trackSectionWrap {
+    margin-bottom: 16px;
   }
 
-  .vaultGrid {
-    grid-template-columns: 1fr;
+  .subscribeTab {
+    padding: 8px 16px;
+    font-size: 0.78rem;
+  }
+
+  .sectionCard {
+    padding: 14px 14px;
+  }
+
+  .modalCard {
+    padding: 20px 16px;
+  }
+
+  .trackList {
+    gap: 18px;
+  }
+
+  .trackItem + .trackItem {
+    padding-top: 18px;
+  }
+
+  .trackTitle {
+    font-size: 0.82rem;
+  }
+
+  .socialsBar {
+    padding: 0;
+  }
+
+  .socialsDock {
+    width: 100%;
+    border-left: none;
+    border-right: none;
+    border-radius: 12px 12px 0 0;
+    padding: 9px 14px calc(9px + env(safe-area-inset-bottom, 0px));
     gap: 10px;
   }
 
-  .vaultText {
-    font-size: 0.84rem;
+  .socialsLabel {
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
   }
 
-  .featuredGrid {
-    grid-template-columns: 1fr;
+  .socialsItems {
+    flex: 1;
+    justify-content: space-around;
     gap: 8px;
   }
 
-  .wireframeSlot {
-    flex-direction: row;
-    justify-content: flex-start;
-    text-align: left;
-    min-height: 0;
-    padding: 10px 12px;
-    gap: 12px;
+  .socialItem {
+    font-size: 0.78rem;
+    gap: 5px;
   }
 
-  .slotText {
-    align-items: flex-start;
-    gap: 2px;
-  }
-
-  .playCircle {
-    width: 34px;
-    height: 34px;
-    font-size: 0.85rem;
-  }
-
-  .slotTitle {
-    font-size: 0.85rem;
-  }
-
-  .slotMeta {
-    font-size: 0.74rem;
-  }
-
-  .trackRow {
-    flex-direction: column;
-    align-items: flex-start;
+  .socialIcon {
+    width: 16px;
+    height: 16px;
   }
 }
