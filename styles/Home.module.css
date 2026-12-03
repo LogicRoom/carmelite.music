@@ -1,7 +1,7 @@
 .wrapper {
   max-width: 960px;
   margin: 0 auto;
-  padding: 24px 20px 104px;
+  padding: 18px 20px 96px;
   position: relative;
   z-index: 1;
 }
@@ -12,7 +12,7 @@
   align-items: center;
   justify-content: center;
   gap: 16px;
-  margin-bottom: 10px;
+  margin-bottom: 6px;
   text-align: left;
 }
 
@@ -102,7 +102,7 @@
 }
 
 .pageSubheading {
-  margin: 0 0 18px 0;
+  margin: 0 0 4px 0;
   text-align: center;
   font-size: 0.96rem;
   font-weight: 400;
@@ -197,7 +197,8 @@
   height: 166px;
   border: 0;
   border-radius: 8px;
-  background: #090507;
+  background: #141418;
+  filter: invert(0.95) hue-rotate(180deg) saturate(1.1);
 }
 
 /* Sticky bottom socials tab */
@@ -414,7 +415,7 @@
 
   .pageSubheading {
     font-size: 0.86rem;
-    margin-bottom: 14px;
+    margin-bottom: 4px;
   }
 
   .trackSectionWrap {

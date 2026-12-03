@@ -39,7 +39,7 @@ const SOCIAL_ICONS = {
 
 function getSoundCloudEmbedUrl(track) {
   if (track.embedUrl) return track.embedUrl;
-  return `https://w.soundcloud.com/player/?url=${encodeURIComponent(track.url)}&color=%23c8285f&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false`;
+  return `https://w.soundcloud.com/player/?url=${encodeURIComponent(track.url)}&color=%23e3316f&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&show_artwork=false&visual=false`;
 }
 
 export default function Home() {
@@ -100,7 +100,7 @@ export default function Home() {
           </div>
         </header>
 
-        <p className={styles.pageSubheading}>dl fresh 90s remixes every month</p>
+        <p className={styles.pageSubheading}>fresh DJ weapons and remixes every month</p>
 
         <div className={`${styles.trackSectionWrap} reveal`}>
           <div className={styles.subscribeTabRow}>
@@ -209,7 +209,7 @@ export default function Home() {
               Subscribe<span className={styles.accent}>.</span>
             </h3>
             <p className={styles.modalSubtitle}>
-              dl fresh 90s remixes every month straight to your inbox.
+              fresh remixes to your inbox - every month.
             </p>
 
             <KitEmailForm />
