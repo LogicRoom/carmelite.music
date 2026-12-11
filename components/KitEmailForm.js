@@ -3,7 +3,7 @@ import Script from "next/script";
 import styles from "./KitEmailForm.module.css";
 
 const KIT_ACTION_URL = "https://app.kit.com/forms/10246468/subscriptions";
-const SUCCESS_MESSAGE = "Success! Now check your email to confirm your subscription.";
+const SUCCESS_MESSAGE = "Success! you are now on the list, next remix dropping soon!";
 
 const KIT_FORM_OPTIONS = JSON.stringify({
   settings: {
