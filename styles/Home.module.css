@@ -611,43 +611,43 @@
   }
 
   .rightTabs {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    align-items: flex-end;
     gap: 0;
     width: 100%;
     margin-left: 0;
     margin-bottom: -1px;
-    align-items: stretch;
-    border-radius: 10px 10px 0 0;
-    overflow: hidden;
-    border: 1px solid rgba(227, 49, 111, 0.52);
-    border-bottom: none;
     box-shadow: 0 -2px 14px rgba(227, 49, 111, 0.18);
   }
 
   .subscribeTab {
     order: 1;
+    flex: 1 1 0;
     margin-bottom: 0;
-    padding: 10px 8px;
-    font-size: 0.76rem;
+    padding: 10px 10px;
+    font-size: 0.78rem;
     gap: 6px;
     justify-content: center;
-    border: none;
-    border-right: 1px solid rgba(227, 49, 111, 0.35);
-    border-radius: 0;
+    border: 1px solid var(--accent);
+    border-bottom: none;
+    border-radius: 10px 10px 0 0;
     box-shadow: none;
   }
 
   .abletonLink {
     order: 2;
+    flex: 1 1 0;
+    align-self: flex-end;
     margin-bottom: 0;
-    padding: 10px 8px;
-    font-size: 0.74rem;
-    font-weight: 600;
+    padding: 6px 10px;
+    font-size: 0.68rem;
+    font-weight: 500;
     justify-content: center;
     background: rgba(14, 12, 18, 0.94);
-    border: none;
-    border-radius: 0;
+    border: 1px solid rgba(227, 49, 111, 0.52);
+    border-left: none;
+    border-bottom: none;
+    border-radius: 0 10px 0 0;
     box-shadow: none;
   }
 
