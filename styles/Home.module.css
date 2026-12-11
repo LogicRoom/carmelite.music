@@ -49,6 +49,7 @@
   width: 112px;
   height: 112px;
   object-fit: contain;
+  opacity: 0.38;
   opacity: 0.68;
   filter: drop-shadow(0 0 26px rgba(227, 49, 111, 0.78));
   transform: translateZ(0);
@@ -130,10 +131,12 @@
     filter: drop-shadow(0 0 40px rgba(227, 49, 111, 0.95));
   }
   65% {
+    opacity: 0.48;
     opacity: 0.78;
     transform: translateZ(0) scale(1.04);
   }
   100% {
+    opacity: 0.38;
     opacity: 0.68;
     transform: translateZ(0) scale(1);
     filter: drop-shadow(0 0 26px rgba(227, 49, 111, 0.78));
@@ -533,11 +536,11 @@
 
 @media (max-width: 768px) {
   .wrapper {
-    padding: 26px 14px 96px;
+    padding: 20px 12px 92px;
   }
 
   .brandHeader {
-    padding: 12px 0 8px;
+    padding: 10px 0 10px;
     margin-bottom: 8px;
   }
 
@@ -554,6 +557,13 @@
   .mainLogo {
     width: 84px;
     height: 84px;
+    opacity: 0.35;
+  }
+
+  .brandText {
+    padding: 0;
+    background: none;
+    border-radius: 0;
   }
 
   .brandTitle {
@@ -570,15 +580,28 @@
     font-size: 0.9rem;
   }
 
+  .trackSectionWrap {
+    margin-bottom: 16px;
+  }
+
   .subscribeTabRow {
+    flex-direction: column;
+    align-items: stretch;
     gap: 8px;
   }
 
   .straplineTab {
-    font-size: 0.66rem;
-    margin-left: 10px;
-    padding: 4px 9px;
-    gap: 4px;
+    align-self: flex-start;
+    margin-left: 2px;
+    margin-bottom: 0;
+    padding: 4px 11px;
+    font-size: 0.68rem;
+    gap: 5px;
+    background: rgba(12, 12, 16, 0.85);
+    border: 1px solid rgba(227, 49, 111, 0.35);
+    border-radius: 6px;
+    box-shadow: none;
+    color: var(--text-main);
   }
 
   .straplineIcon,
@@ -587,28 +610,53 @@
     height: 11px;
   }
 
-  .trackSectionWrap {
-    margin-bottom: 16px;
-  }
-
-  .subscribeTab {
-    flex-shrink: 0;
-    padding: 8px 14px;
-    font-size: 0.78rem;
-  }
-
   .rightTabs {
-    gap: 8px;
-    margin-left: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    width: 100%;
+    margin-left: 0;
+    margin-bottom: -1px;
+    align-items: stretch;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+    border: 1px solid rgba(227, 49, 111, 0.52);
+    border-bottom: none;
+    box-shadow: 0 -2px 14px rgba(227, 49, 111, 0.18);
   }
 
   .abletonLink {
-    padding: 4px 9px;
-    font-size: 0.66rem;
+    margin-bottom: 0;
+    padding: 10px 8px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    justify-content: center;
+    background: rgba(14, 12, 18, 0.94);
+    border: none;
+    border-right: 1px solid rgba(227, 49, 111, 0.35);
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .subscribeTab {
+    margin-bottom: 0;
+    padding: 10px 8px;
+    font-size: 0.76rem;
+    gap: 6px;
+    justify-content: center;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .subscribeIcon {
+    width: 14px;
+    height: 14px;
   }
 
   .sectionCard {
-    padding: 14px 14px;
+    border-radius: 0 0 10px 10px;
+    padding: 14px 12px;
   }
 
   .modalCard {
@@ -625,6 +673,7 @@
 
   .trackTitle {
     font-size: 0.82rem;
+    line-height: 1.3;
   }
 
   .socialsBar {
@@ -659,18 +708,5 @@
   .socialIcon {
     width: 14px;
     height: 14px;
-  }
-}
-
-@media (max-width: 560px) {
-  .subscribeTabRow {
-    flex-wrap: wrap;
-    row-gap: 8px;
-  }
-
-  .straplineTab {
-    margin-bottom: 0;
-    border-bottom: 1px solid rgba(227, 49, 111, 0.58);
-    border-radius: 999px;
   }
 }
