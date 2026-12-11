@@ -138,7 +138,10 @@ export default function Home() {
                 rel="noopener"
                 className={styles.abletonLink}
               >
-                get ableton templates ➜
+                <span>get ableton templates</span>
+                <span className={styles.mobileNavArrow} aria-hidden="true">
+                  ➜
+                </span>
               </a>
               <button
                 type="button"

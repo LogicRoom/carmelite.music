@@ -248,6 +248,7 @@
 .abletonLink {
   display: inline-flex;
   align-items: center;
+  gap: 5px;
   background: rgba(18, 14, 20, 0.94);
   color: var(--text-bright);
   border: 1px solid rgba(227, 49, 111, 0.58);
@@ -268,6 +269,10 @@
   backdrop-filter: blur(8px);
   touch-action: manipulation;
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mobileNavArrow {
+  display: none;
 }
 
 .subscribeTab {
@@ -649,6 +654,11 @@
     border-bottom: none;
     border-radius: 0 10px 0 0;
     box-shadow: none;
+  }
+
+  .mobileNavArrow {
+    display: inline-block;
+    line-height: 1;
   }
 
   .subscribeIcon {
