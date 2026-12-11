@@ -56,10 +56,8 @@ const KIT_FORM_OPTIONS = JSON.stringify({
 
 export default function KitEmailForm() {
   const uid = useId();
-  const nameId = `vip-name-${uid}`;
   const emailId = `vip-email-${uid}`;
 
-  const [firstName, setFirstName] = useState("");
   const [emailAddress, setEmailAddress] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -74,7 +72,6 @@ export default function KitEmailForm() {
 
     try {
       const formData = new URLSearchParams();
-      formData.append("fields[first_name]", firstName.trim());
       formData.append("email_address", emailAddress.trim());
 
       await fetch(KIT_ACTION_URL, {
@@ -142,22 +139,6 @@ export default function KitEmailForm() {
             className={`seva-fields formkit-fields ${styles.form}`}
           >
             <div className={styles.fields}>
-              <div className={`formkit-field ${styles.field}`}>
-                <label className={styles.srOnly} htmlFor={nameId}>
-                  Name
-                </label>
-                <input
-                  id={nameId}
-                  className={`formkit-input ${styles.input}`}
-                  name="fields[first_name]"
-                  type="text"
-                  placeholder="Name"
-                  aria-label="First Name"
-                  value={firstName}
-                  onChange={(e) => setFirstName(e.target.value)}
-                />
-              </div>
-
               <div className={`formkit-field ${styles.field}`}>
                 <label className={styles.srOnly} htmlFor={emailId}>
                   Email

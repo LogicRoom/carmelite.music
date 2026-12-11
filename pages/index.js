@@ -246,7 +246,7 @@ export default function Home() {
               Subscribe<span className={styles.accent}>.</span>
             </h3>
             <p className={styles.modalSubtitle}>
-              fresh remixes to your inbox - every month.
+              fresh 90s edits/remixes to your inbox - every month.
             </p>
 
             <KitEmailForm />
