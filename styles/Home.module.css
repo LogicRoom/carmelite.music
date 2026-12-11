@@ -154,6 +154,38 @@
   z-index: 2;
 }
 
+.rightTabs {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.abletonLink {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(18, 14, 20, 0.94);
+  color: var(--text-bright);
+  border: 1px solid rgba(227, 49, 111, 0.58);
+  border-bottom: none;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  margin-bottom: -1px;
+  padding: 5px 14px;
+  font-family: "Lexend", sans-serif;
+  font-size: 0.76rem;
+  font-weight: 500;
+  text-transform: lowercase;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 -2px 14px rgba(227, 49, 111, 0.22);
+  backdrop-filter: blur(8px);
+  touch-action: manipulation;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
 .subscribeTab {
   appearance: none;
   display: inline-flex;
@@ -401,6 +433,13 @@
     box-shadow: 0 0 24px rgba(227, 49, 111, 0.72);
   }
 
+  .abletonLink:hover {
+    background: rgba(25, 20, 34, 0.95);
+    border-color: var(--accent);
+    color: #f9a8c4;
+    box-shadow: 0 0 14px rgba(227, 49, 111, 0.28);
+  }
+
   .modalClose:hover {
     color: var(--text-bright);
   }
@@ -472,6 +511,16 @@
     font-size: 0.78rem;
   }
 
+  .rightTabs {
+    gap: 8px;
+    margin-left: auto;
+  }
+
+  .abletonLink {
+    padding: 4px 9px;
+    font-size: 0.66rem;
+  }
+
   .sectionCard {
     padding: 14px 14px;
   }
@@ -524,5 +573,18 @@
   .socialIcon {
     width: 14px;
     height: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .subscribeTabRow {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .straplineTab {
+    margin-bottom: 0;
+    border-bottom: 1px solid rgba(227, 49, 111, 0.58);
+    border-radius: 999px;
   }
 }
