@@ -138,7 +138,7 @@ export default function Home() {
                 rel="noopener"
                 className={styles.abletonLink}
               >
-                ableton templates
+                get ableton templates ➜
               </a>
               <button
                 type="button"
